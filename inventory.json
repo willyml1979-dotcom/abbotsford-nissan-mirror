@@ -1,16 +1,16 @@
 {
   "dealership": "Abbotsford Nissan",
-  "generated_at": "2026-11-18T19:05:39",
-  "vehicle_count": 163,
+  "generated_at": "2026-12-10T11:22:43",
+  "vehicle_count": 155,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
     {
-      "name": "Nissan Pathfinder 2014 for salein Abbotsford",
-      "vin": "5N1AR2MM5EC614711",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/a5dc22601d80.html",
+      "name": "Jeep Wrangler 2016 for salein Abbotsford",
+      "vin": "1C4BJWEGXGL150589",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/e9741c8c15c5.html",
       "condition": "used",
-      "price": 8880.0,
+      "price": 26995.0,
       "price_currency": "CAD"
     },
     {
@@ -22,10 +22,12 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Nissan Qashqai 2019 for salein Abbotsford",
-      "vin": "JN1BJ1CP0KW215921",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/b32b79bc8a8d.html",
-      "condition": "used"
+      "name": "Nissan Sentra 2018 for salein Abbotsford",
+      "vin": "3N1AB7AP2JY292392",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/6d8b0a9ea2c5.html",
+      "condition": "used",
+      "price": 11290.0,
+      "price_currency": "CAD"
     },
     {
       "name": "Acura MDX 2020 for salein Abbotsford",
@@ -46,7 +48,15 @@
       "vin": "3N1CP5CV2LL549691",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/c04da850b305.html",
       "condition": "used",
-      "price": 14990.0,
+      "price": 14290.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Wrangler 2021 for salein Abbotsford",
+      "vin": "1C4HJXFN7MW652760",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/84b3b276d712.html",
+      "condition": "used",
+      "price": 35995.0,
       "price_currency": "CAD"
     },
     {
@@ -58,11 +68,19 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Kia Sportage 2021 for salein Abbotsford",
-      "vin": "KNDPNCAC5M7854246",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/b031035cab7c.html",
+      "name": "Nissan Kicks 2021 for salein Abbotsford",
+      "vin": "3N1CP5CV9ML486977",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/7df2e9f469be.html",
       "condition": "used",
-      "price": 16390.0,
+      "price": 16900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Versa 2021 for salein Abbotsford",
+      "vin": "3N1CN8EV1ML876007",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/f6b59d87e0cf.html",
+      "condition": "used",
+      "price": 15998.0,
       "price_currency": "CAD"
     },
     {
@@ -72,12 +90,6 @@
       "condition": "used",
       "price": 25980.0,
       "price_currency": "CAD"
-    },
-    {
-      "name": "BMW X5 2022 for salein Abbotsford",
-      "vin": "5UXCR6C06N9L89648",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/aad4bb390704.html",
-      "condition": "used"
     },
     {
       "name": "Mitsubishi Outlander 2022 for salein Abbotsford",
@@ -92,7 +104,7 @@
       "vin": "1C6RRFCG2NN307499",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/fbe017b93f50.html",
       "condition": "used",
-      "price": 30998.0,
+      "price": 30690.0,
       "price_currency": "CAD"
     },
     {
@@ -104,27 +116,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Tesla Model Y 2022 for salein Abbotsford",
-      "vin": "7SAYGDEF3NF541946",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/38f041dc6f4f.html",
-      "condition": "used",
-      "price": 40880.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "BMW X3 2023 for salein Abbotsford",
       "vin": "5UX53DP05P9P89440",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/9eaf9979bd8d.html",
       "condition": "used",
       "price": 40998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Honda Odyssey 2023 for salein Abbotsford",
-      "vin": "5FNRL6H87PB504195",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/951891b2036b.html",
-      "condition": "used",
-      "price": 42500.0,
       "price_currency": "CAD"
     },
     {
@@ -144,19 +140,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Nissan Rogue 2023 for salein Abbotsford",
-      "vin": "5N1AT3AB4PC685959",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/1589f9c9a61c.html",
+      "name": "Toyota GR Corolla 2023 for salein Abbotsford",
+      "vin": "JTNABAAE6PA007713",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/f9e1ec68b7c5.html",
       "condition": "used",
-      "price": 21490.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Acura MDX 2024 for salein Abbotsford",
-      "vin": "5J8YE1H8XRL803593",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/a0c2f4cb3338.html",
-      "condition": "used",
-      "price": 52980.0,
+      "price": 48888.0,
       "price_currency": "CAD"
     },
     {
@@ -176,19 +164,19 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Ford Bronco Sport 2024 for salein Abbotsford",
+      "vin": "3FMCR9B60RRE71809",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/5d490210a5c1.html",
+      "condition": "used",
+      "price": 24480.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Infiniti QX60 2024 for salein Abbotsford",
       "vin": "5N1DL1ES4RC337450",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/20f12bdfbac0.html",
       "condition": "used",
       "price": 39990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Kia Sportage 2024 for salein Abbotsford",
-      "vin": "KNDPUCDF1R7213756",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/ebccd678fcc4.html",
-      "condition": "used",
-      "price": 28900.0,
       "price_currency": "CAD"
     },
     {
@@ -200,11 +188,19 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Nissan Kicks 2024 for salein Abbotsford",
-      "vin": "3N1CP5CVXRL578770",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/71685206bd19.html",
+      "name": "Nissan Pathfinder 2024 for salein Abbotsford",
+      "vin": "5N1DR3DF1RC257974",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/915de8655728.html",
       "condition": "used",
-      "price": 22490.0,
+      "price": 43995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Toyota RAV4 2024 for salein Abbotsford",
+      "vin": "2T3J1RFV1RW461502",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/c0451b2dc888.html",
+      "condition": "used",
+      "price": 43995.0,
       "price_currency": "CAD"
     },
     {
@@ -232,19 +228,19 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Chrysler Pacifica 2025 for salein Abbotsford",
-      "vin": "2C4RC1GG6SR602711",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/a47789ce38c4.html",
-      "condition": "used",
-      "price": 34500.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Ford F-150 2025 for salein Abbotsford",
       "vin": "1FTFW3L86SKE49976",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/22ddf1d9e549.html",
       "condition": "used",
       "price": 48988.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus RZ 2025 for salein Abbotsford",
+      "vin": "JTJAAAAB0SA029175",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/22614d953e3b.html",
+      "condition": "used",
+      "price": 49980.0,
       "price_currency": "CAD"
     },
     {
@@ -256,6 +252,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Nissan Murano 2025 for salein Abbotsford",
+      "vin": "5N1AZ3DT3SC121442",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/9cb9aa792400.html",
+      "condition": "used",
+      "price": 39998.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Nissan Rogue 2025 for salein Abbotsford",
       "vin": "JN8BT3BB3SW427922",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/16ff23491751.html",
@@ -264,11 +268,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Nissan Versa 2025 for salein Abbotsford",
-      "vin": "3N1CN8EV6SL863976",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/39cc7cb52211.html",
+      "name": "RAM ProMaster Cargo Van 2025 for salein Abbotsford",
+      "vin": "3C6LRVCG7SE553013",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/bc047beea3a2.html",
       "condition": "used",
-      "price": 21690.0,
+      "price": 45995.0,
       "price_currency": "CAD"
     },
     {
@@ -280,6 +284,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Volkswagen Taos 2025 for salein Abbotsford",
+      "vin": "3VV8C7B21SM031194",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/1c204c0f01b6.html",
+      "condition": "used",
+      "price": 26798.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Lexus RX 2026 for salein Abbotsford",
       "vin": "2T2BBMCA4TC110456",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/1a465a5b1280.html",
@@ -288,14 +300,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2014 Nissan Pathfinder Sin Abbotsford",
-      "vin": "5N1AR2MM5EC614711",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/287397af82bc.html",
-      "year": 2014,
-      "make": "Nissan",
-      "model": "Pathfinder",
+      "name": "2016 Jeep Wrangler Saharain Abbotsford",
+      "vin": "1C4BJWEGXGL150589",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/7e188913c032.html",
+      "year": 2016,
+      "make": "Jeep",
+      "model": "Wrangler",
       "condition": "used",
-      "price": 8880.0,
+      "price": 26995.0,
       "price_currency": "CAD"
     },
     {
@@ -328,7 +340,7 @@
       "make": "Nissan",
       "model": "Sentra",
       "condition": "used",
-      "price": 12990.0,
+      "price": 11290.0,
       "price_currency": "CAD"
     },
     {
@@ -339,51 +351,7 @@
       "make": "Nissan",
       "model": "Sentra",
       "condition": "used",
-      "price": 11990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Nissan Sentra ",
-      "vin": "3N1AB7AP2JY292392",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/6d8b0a9ea2c5.html",
-      "year": 2018,
-      "make": "Nissan",
-      "model": "Sentra",
-      "condition": "used",
-      "price": 12990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Nissan Kicks SRin Abbotsford",
-      "vin": "3N1CP5CU6KL539350",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/092e81a5a5b8.html",
-      "year": 2019,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "used",
-      "price": 17490.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Nissan Kicks SRin Abbotsford",
-      "vin": "3N1CP5CU6KL539350",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/20695cab6b25.html",
-      "year": 2019,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "used",
-      "price": 17490.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Nissan Kicks ",
-      "vin": "3N1CP5CU6KL539350",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/c6c16a6d82b4.html",
-      "year": 2019,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "used",
-      "price": 17490.0,
+      "price": 11290.0,
       "price_currency": "CAD"
     },
     {
@@ -405,7 +373,29 @@
       "make": "Acura",
       "model": "MDX",
       "condition": "used",
-      "price": 31490.0,
+      "price": 29980.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 Hyundai Kona 2.0L Essential FWDin Abbotsford",
+      "vin": "KM8K12AA3LU423561",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/9c06c88dd96f.html",
+      "year": 2020,
+      "make": "Hyundai",
+      "model": "Kona",
+      "condition": "used",
+      "price": 16490.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 Hyundai Kona 2.0L Essential FWDin Abbotsford",
+      "vin": "KM8K12AA3LU423561",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/3da060d88d93.html",
+      "year": 2020,
+      "make": "Hyundai",
+      "model": "Kona",
+      "condition": "used",
+      "price": 16490.0,
       "price_currency": "CAD"
     },
     {
@@ -416,7 +406,7 @@
       "make": "Nissan",
       "model": "Kicks",
       "condition": "used",
-      "price": 14990.0,
+      "price": 14290.0,
       "price_currency": "CAD"
     },
     {
@@ -427,51 +417,18 @@
       "make": "Nissan",
       "model": "Kicks",
       "condition": "used",
-      "price": 14990.0,
+      "price": 14290.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Porsche 911 ",
-      "vin": "WP0AB2A92LS227027",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/7fa00f07dc2f.html",
-      "year": 2020,
-      "make": "Porsche",
-      "model": "911",
-      "condition": "used",
-      "price": 129980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 BMW 3 Series Plug-In Hybrid North Americain Abbotsford",
-      "vin": "3MW5P9J05M8B83263",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/895855a786cd.html",
+      "name": "2021 Jeep Wrangler Rubiconin Abbotsford",
+      "vin": "1C4HJXFN7MW652760",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/6a927f3c9cfd.html",
       "year": 2021,
-      "make": "BMW",
-      "model": "3 Series Plug-In Hybrid",
+      "make": "Jeep",
+      "model": "Wrangler",
       "condition": "used",
-      "price": 29988.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 BMW 3 Series Plug-In Hybrid North Americain Abbotsford",
-      "vin": "3MW5P9J05M8B83263",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/233a2bd5177b.html",
-      "year": 2021,
-      "make": "BMW",
-      "model": "3 Series Plug-In Hybrid",
-      "condition": "used",
-      "price": 29988.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 BMW 3 Series ",
-      "vin": "3MW5R7J07M8B49663",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/dc7912404b67.html",
-      "year": 2021,
-      "make": "BMW",
-      "model": "3 Series",
-      "condition": "used",
-      "price": 29490.0,
+      "price": 35995.0,
       "price_currency": "CAD"
     },
     {
@@ -497,28 +454,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Kia Sportage Ex Sin Abbotsford",
-      "vin": "KNDPNCAC5M7854246",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/f601ebb49db5.html",
-      "year": 2021,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "used",
-      "price": 16390.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Kia Sportage Ex Sin Abbotsford",
-      "vin": "KNDPNCAC5M7854246",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/6a1091cd41db.html",
-      "year": 2021,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "used",
-      "price": 16390.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2021 Nissan Kicks SVin Abbotsford",
       "vin": "3N1CP5CV9ML486977",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/14a51399145f.html",
@@ -526,7 +461,7 @@
       "make": "Nissan",
       "model": "Kicks",
       "condition": "used",
-      "price": 18590.0,
+      "price": 16900.0,
       "price_currency": "CAD"
     },
     {
@@ -559,84 +494,29 @@
       "make": "Nissan",
       "model": "Kicks",
       "condition": "used",
-      "price": 18980.0,
+      "price": 17790.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Nissan Kicks ",
-      "vin": "3N1CP5CV9ML486977",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/7df2e9f469be.html",
+      "name": "2021 Nissan Versa SV CVTin Abbotsford",
+      "vin": "3N1CN8EV1ML876007",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/20553c3dbd51.html",
       "year": 2021,
       "make": "Nissan",
-      "model": "Kicks",
+      "model": "Versa",
       "condition": "used",
-      "price": 18590.0,
+      "price": 15998.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Nissan Rogue Platinumin Abbotsford",
-      "vin": "JN8AT3DD4MW313795",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/2b492218581e.html",
+      "name": "2021 Nissan Versa SV CVTin Abbotsford",
+      "vin": "3N1CN8EV1ML876007",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/52ffdd59de89.html",
       "year": 2021,
       "make": "Nissan",
-      "model": "Rogue",
+      "model": "Versa",
       "condition": "used",
-      "price": 21980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Nissan Rogue Platinumin Abbotsford",
-      "vin": "JN8AT3DD4MW313795",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/164797245957.html",
-      "year": 2021,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used",
-      "price": 19990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Nissan Rogue ",
-      "vin": "JN8AT3DD4MW313795",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/46ac9db5da6d.html",
-      "year": 2021,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used",
-      "price": 21980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Nissan Sentra SRin Abbotsford",
-      "vin": "3N1AB8DV8MY212565",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/53507f11b1ed.html",
-      "year": 2021,
-      "make": "Nissan",
-      "model": "Sentra",
-      "condition": "used",
-      "price": 19980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Nissan Sentra SRin Abbotsford",
-      "vin": "3N1AB8DV8MY212565",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/cc3bff62eeea.html",
-      "year": 2021,
-      "make": "Nissan",
-      "model": "Sentra",
-      "condition": "used",
-      "price": 19980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Nissan Sentra ",
-      "vin": "3N1AB8DV8MY212565",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/ca6787f9f1e4.html",
-      "year": 2021,
-      "make": "Nissan",
-      "model": "Sentra",
-      "condition": "used",
-      "price": 19980.0,
+      "price": 15998.0,
       "price_currency": "CAD"
     },
     {
@@ -669,7 +549,7 @@
       "make": "RAM",
       "model": "1500",
       "condition": "used",
-      "price": 30998.0,
+      "price": 30690.0,
       "price_currency": "CAD"
     },
     {
@@ -680,7 +560,7 @@
       "make": "RAM",
       "model": "1500",
       "condition": "used",
-      "price": 30998.0,
+      "price": 30690.0,
       "price_currency": "CAD"
     },
     {
@@ -706,28 +586,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Tesla Model Y Performancein Abbotsford",
-      "vin": "7SAYGDEF3NF541946",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/51c4b986e28c.html",
-      "year": 2022,
-      "make": "Tesla",
-      "model": "Model Y",
-      "condition": "used",
-      "price": 40880.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Tesla Model Y Performancein Abbotsford",
-      "vin": "7SAYGDEF3NF541946",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/74b1474a9a6e.html",
-      "year": 2022,
-      "make": "Tesla",
-      "model": "Model Y",
-      "condition": "used",
-      "price": 40880.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 BMW X3 Xdrive30iin Abbotsford",
       "vin": "5UX53DP05P9P89440",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/aecc6138e46b.html",
@@ -747,6 +605,28 @@
       "model": "X3",
       "condition": "used",
       "price": 40998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Nissan Frontier Crew Cab PRO-4X Standard Bed 4x4in Abbotsford",
+      "vin": "1N6ED1EK2PN642949",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/872a3c198c73.html",
+      "year": 2023,
+      "make": "Nissan",
+      "model": "Frontier",
+      "condition": "used",
+      "price": 45990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Nissan Frontier Crew Cab PRO-4X Standard Bed 4x4in Abbotsford",
+      "vin": "1N6ED1EK2PN642949",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/3c77ab3847e7.html",
+      "year": 2023,
+      "make": "Nissan",
+      "model": "Frontier",
+      "condition": "used",
+      "price": 45990.0,
       "price_currency": "CAD"
     },
     {
@@ -772,25 +652,69 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Nissan Rogue Sin Abbotsford",
-      "vin": "5N1AT3AB4PC685959",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/6e883bf1eb85.html",
+      "name": "2023 Toyota GR Corolla Core AWDin Abbotsford",
+      "vin": "JTNABAAE6PA007713",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/77e8893875bb.html",
       "year": 2023,
-      "make": "Nissan",
-      "model": "Rogue",
+      "make": "Toyota",
+      "model": "GR Corolla",
       "condition": "used",
-      "price": 21490.0,
+      "price": 48888.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Nissan Rogue Sin Abbotsford",
-      "vin": "5N1AT3AB4PC685959",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/4b14ab824234.html",
+      "name": "2023 Toyota GR Corolla Core AWDin Abbotsford",
+      "vin": "JTNABAAE6PA007713",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/9a4b0605d97e.html",
       "year": 2023,
-      "make": "Nissan",
-      "model": "Rogue",
+      "make": "Toyota",
+      "model": "GR Corolla",
       "condition": "used",
-      "price": 23980.0,
+      "price": 48888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Acura ZDX A-Spec Packagein Abbotsford",
+      "vin": "4W5KHNRL7RZ501944",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/9abd152099e9.html",
+      "year": 2024,
+      "make": "Acura",
+      "model": "ZDX",
+      "condition": "used",
+      "price": 46980.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Acura ZDX A-Spec Packagein Abbotsford",
+      "vin": "4W5KHNRL7RZ501944",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/00cc8a89a644.html",
+      "year": 2024,
+      "make": "Acura",
+      "model": "ZDX",
+      "condition": "used",
+      "price": 46980.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 BMW X4 Xdrive30iin Abbotsford",
+      "vin": "5UX33DT03R9T94852",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/8ce8dc2fafcc.html",
+      "year": 2024,
+      "make": "BMW",
+      "model": "X4",
+      "condition": "used",
+      "price": 46990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 BMW X4 Xdrive30iin Abbotsford",
+      "vin": "5UX33DT03R9T94852",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/c24dc5b3d03c.html",
+      "year": 2024,
+      "make": "BMW",
+      "model": "X4",
+      "condition": "used",
+      "price": 46990.0,
       "price_currency": "CAD"
     },
     {
@@ -816,17 +740,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Ford Bronco Sport ",
-      "vin": "3FMCR9B60RRE71809",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/5d490210a5c1.html",
-      "year": 2024,
-      "make": "Ford",
-      "model": "Bronco Sport",
-      "condition": "used",
-      "price": 25999.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Infiniti QX60 Purein Abbotsford",
       "vin": "5N1DL1ES4RC337450",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/0a1d7a8cb632.html",
@@ -838,47 +751,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Kia Sportage X-Linein Abbotsford",
-      "vin": "KNDPUCDF1R7213756",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/83ce0f4947c6.html",
-      "year": 2024,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "used",
-      "price": 28900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Kia Sportage X-Linein Abbotsford",
-      "vin": "KNDPUCDF1R7213756",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/394c96ed1c9c.html",
-      "year": 2024,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "used",
-      "price": 28900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Nissan Kicks SVin Abbotsford",
-      "vin": "3N1CP5CVXRL578770",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/48fcf3460bb3.html",
+      "name": "2024 Nissan Pathfinder Platinumin Abbotsford",
+      "vin": "5N1DR3DF1RC257974",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/a41e63ea6f1a.html",
       "year": 2024,
       "make": "Nissan",
-      "model": "Kicks",
+      "model": "Pathfinder",
       "condition": "used",
-      "price": 22490.0,
+      "price": 43995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Nissan Kicks SVin Abbotsford",
-      "vin": "3N1CP5CVXRL578770",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/beabf6462319.html",
+      "name": "2024 Toyota RAV4 Trailin Abbotsford",
+      "vin": "2T3J1RFV1RW461502",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/1fd7be666214.html",
       "year": 2024,
-      "make": "Nissan",
-      "model": "Kicks",
+      "make": "Toyota",
+      "model": "RAV4",
       "condition": "used",
-      "price": 22490.0,
+      "price": 43995.0,
       "price_currency": "CAD"
     },
     {
@@ -948,25 +839,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Chrysler Pacifica Limitedin Abbotsford",
-      "vin": "2C4RC1GG6SR602711",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/bc57f5b8e095.html",
+      "name": "2025 Ford F-150 XLTin Abbotsford",
+      "vin": "1FTFW3L86SKE49976",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/ae6814348338.html",
       "year": 2025,
-      "make": "Chrysler",
-      "model": "Pacifica",
+      "make": "Ford",
+      "model": "F-150",
       "condition": "used",
-      "price": 34500.0,
+      "price": 47490.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Lexus RZ ",
-      "vin": "JTJAAAAB0SA029175",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/22614d953e3b.html",
+      "name": "2025 Ford F-150 XLTin Abbotsford",
+      "vin": "1FTFW3L86SKE49976",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/a184d7aaa777.html",
       "year": 2025,
-      "make": "Lexus",
-      "model": "RZ",
+      "make": "Ford",
+      "model": "F-150",
       "condition": "used",
-      "price": 52498.0,
+      "price": 47490.0,
       "price_currency": "CAD"
     },
     {
@@ -978,6 +869,17 @@
       "model": "Kicks",
       "condition": "used",
       "price": 19998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Nissan Kicks Play S FWDin Abbotsford",
+      "vin": "3N1CP5BV6SL479726",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/a227bc77ca59.html",
+      "year": 2025,
+      "make": "Nissan",
+      "model": "Kicks",
+      "condition": "used",
+      "price": 19890.0,
       "price_currency": "CAD"
     },
     {
@@ -1003,25 +905,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Nissan Kicks Play S FWDin Abbotsford",
-      "vin": "3N1CP5BV6SL505970",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/a019b6b5cac3.html",
+      "name": "2025 Nissan Murano AWD Platinumin Abbotsford",
+      "vin": "5N1AZ3DT3SC121442",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/0d670206db51.html",
       "year": 2025,
       "make": "Nissan",
-      "model": "Kicks",
+      "model": "Murano",
       "condition": "used",
-      "price": 21888.0,
+      "price": 39998.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Nissan Kicks Play S FWDin Abbotsford",
-      "vin": "3N1CP5BV6SL505970",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/0d0df2130aac.html",
+      "name": "2025 Nissan Murano AWD Platinumin Abbotsford",
+      "vin": "5N1AZ3DT3SC121442",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/a0c7352b5f6d.html",
       "year": 2025,
       "make": "Nissan",
-      "model": "Kicks",
+      "model": "Murano",
       "condition": "used",
-      "price": 21888.0,
+      "price": 39998.0,
       "price_currency": "CAD"
     },
     {
@@ -1069,25 +971,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Nissan Versa SVin Abbotsford",
-      "vin": "3N1CN8EV6SL863976",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/1be5cea35916.html",
+      "name": "2025 RAM ProMaster Cargo Van Tradesmanin Abbotsford",
+      "vin": "3C6LRVCG7SE553013",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/9588b3c81c59.html",
       "year": 2025,
-      "make": "Nissan",
-      "model": "Versa",
+      "make": "RAM",
+      "model": "ProMaster",
       "condition": "used",
-      "price": 21690.0,
+      "price": 45995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Nissan Versa SVin Abbotsford",
-      "vin": "3N1CN8EV5SL863676",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/6cc8baa53cf6.html",
+      "name": "2025 Volkswagen Taos Trendline 4MOTIONin Abbotsford",
+      "vin": "3VV8C7B21SM031194",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/2a8a6adb8fae.html",
       "year": 2025,
-      "make": "Nissan",
-      "model": "Versa",
+      "make": "Volkswagen",
+      "model": "Taos",
       "condition": "used",
-      "price": 21690.0,
+      "price": 26798.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Volkswagen Taos Trendline 4MOTIONin Abbotsford",
+      "vin": "3VV8C7B21SM031194",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/used/7cc8e85a20ef.html",
+      "year": 2025,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "used",
+      "price": 26798.0,
       "price_currency": "CAD"
     },
     {
