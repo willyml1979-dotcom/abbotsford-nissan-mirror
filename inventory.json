@@ -1,7 +1,7 @@
 {
   "dealership": "Abbotsford Nissan",
-  "generated_at": "2026-12-10T11:22:43",
-  "vehicle_count": 155,
+  "generated_at": "2026-12-10T11:56:46",
+  "vehicle_count": 166,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -1044,7 +1044,7 @@
       "make": "Nissan",
       "model": "Pathfinder",
       "condition": "unknown",
-      "price": 63498.0,
+      "price": 62498.0,
       "price_currency": "CAD"
     },
     {
@@ -1055,7 +1055,7 @@
       "make": "Nissan",
       "model": "Pathfinder",
       "condition": "unknown",
-      "price": 63498.0,
+      "price": 62498.0,
       "price_currency": "CAD"
     },
     {
@@ -1066,7 +1066,7 @@
       "make": "Nissan",
       "model": "Pathfinder",
       "condition": "unknown",
-      "price": 63498.0,
+      "price": 62498.0,
       "price_currency": "CAD"
     },
     {
@@ -1077,7 +1077,7 @@
       "make": "Nissan",
       "model": "Pathfinder",
       "condition": "unknown",
-      "price": 63498.0,
+      "price": 62498.0,
       "price_currency": "CAD"
     },
     {
@@ -1110,7 +1110,7 @@
       "make": "Nissan",
       "model": "Rogue",
       "condition": "unknown",
-      "price": 41098.0,
+      "price": 36098.0,
       "price_currency": "CAD"
     },
     {
@@ -1121,7 +1121,7 @@
       "make": "Nissan",
       "model": "Rogue",
       "condition": "unknown",
-      "price": 41098.0,
+      "price": 36098.0,
       "price_currency": "CAD"
     },
     {
@@ -1187,18 +1187,7 @@
       "make": "Nissan",
       "model": "Rogue",
       "condition": "unknown",
-      "price": 44448.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Nissan Rogue Rock Creekin Abbotsford",
-      "vin": "JN8BT3BB8TW388424",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/inventory/72c3894afe7b.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "unknown",
-      "price": 44448.0,
+      "price": 37298.0,
       "price_currency": "CAD"
     },
     {
@@ -1209,7 +1198,7 @@
       "make": "Nissan",
       "model": "Rogue",
       "condition": "unknown",
-      "price": 44448.0,
+      "price": 37328.0,
       "price_currency": "CAD"
     },
     {
@@ -1220,7 +1209,7 @@
       "make": "Nissan",
       "model": "Rogue",
       "condition": "unknown",
-      "price": 44448.0,
+      "price": 37298.0,
       "price_currency": "CAD"
     },
     {
@@ -1345,6 +1334,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2026 Nissan Rogue AWD Rock Creekin Abbotsford",
+      "vin": "JN8BT3BB3TW389495",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/inventory/6914204d91e0.html",
+      "year": 2026,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "unknown",
+      "price": 37298.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2026 Nissan Rogue Platinumin Abbotsford",
       "vin": "JN8BT3DD3TW432182",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/inventory/1545ff70d9da.html",
@@ -1375,6 +1375,17 @@
       "model": "Rogue",
       "condition": "unknown",
       "price": 44478.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Nissan Rogue AWD Rock Creekin Abbotsford",
+      "vin": "JN8BT3BB2TW389553",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/inventory/8c3f289f3f5e.html",
+      "year": 2026,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "unknown",
+      "price": 37328.0,
       "price_currency": "CAD"
     },
     {
@@ -1411,47 +1422,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Nissan Rogue Rock Creekin Abbotsford",
-      "vin": "JN8BT3BB9TW389307",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/inventory/d23e3f23c579.html",
+      "name": "New 2026 Nissan Rogue AWD Platinumin Abbotsford",
+      "vin": "JN8BT3DD0TW432849",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/inventory/2a76c5c7e302.html",
       "year": 2026,
       "make": "Nissan",
       "model": "Rogue",
       "condition": "unknown",
-      "price": 44993.0,
+      "price": 49078.0,
       "price_currency": "CAD"
     },
     {
-      "name": "New 2027 Nissan Ariya SVin Abbotsford",
+      "name": "New 2027 Nissan Ariya SV+ e-4ORCE AWDin Abbotsford",
       "vin": "JN8DF0BF2VM830081",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/inventory/e9f160c938f0.html",
       "year": 2027,
       "make": "Nissan",
       "model": "Ariya",
       "condition": "unknown",
-      "price": 55748.0,
+      "price": 52748.0,
       "price_currency": "CAD"
     },
     {
-      "name": "New 2027 Nissan Ariya PLATINUM+ e-4ORCE AWDin Abbotsford",
-      "vin": "JN8DF0CHXVM830085",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/inventory/74b43a5f660b.html",
+      "name": "New 2027 Nissan Ariya SV+ e-4ORCE AWDin Abbotsford",
+      "vin": "JN8DF0BF2VM830081",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/inventory/1157a9d23793.html",
       "year": 2027,
       "make": "Nissan",
       "model": "Ariya",
       "condition": "unknown",
-      "price": 62398.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2027 Nissan Ariya PLATINUM+ e-4ORCE AWDin Abbotsford",
-      "vin": "JN8DF0CHXVM830085",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/inventory/0f8891cd0056.html",
-      "year": 2027,
-      "make": "Nissan",
-      "model": "Ariya",
-      "condition": "unknown",
-      "price": 62398.0,
+      "price": 52748.0,
       "price_currency": "CAD"
     },
     {
@@ -1463,6 +1463,17 @@
       "model": "Ariya",
       "condition": "unknown",
       "price": 51448.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Nissan Ariya SV FWDin Abbotsford",
+      "vin": "JN8AF0BE8VM630252",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/inventory/9c1c7a7a6ce8.html",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Ariya",
+      "condition": "unknown",
+      "price": 48448.0,
       "price_currency": "CAD"
     },
     {
@@ -1521,6 +1532,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2027 Nissan Kicks SV AWDin Abbotsford",
+      "vin": "3N8AP6CBXVL302989",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/inventory/1fe5370d0c39.html",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Kicks",
+      "condition": "unknown",
+      "price": 35048.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2027 Nissan Kicks Sv Premiumin Abbotsford",
       "vin": "3N8AP6CB5VL309770",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/inventory/e7a51a80cfda.html",
@@ -1565,6 +1587,94 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2027 Nissan Kicks Sr Premiumin Abbotsford",
+      "vin": "3N8AP6DD6VL323970",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/inventory/ea22be98ee05.html",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Kicks",
+      "condition": "unknown",
+      "price": 38148.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Nissan Kicks Sr Premiumin Abbotsford",
+      "vin": "3N8AP6DD6VL323970",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/inventory/29feee322a39.html",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Kicks",
+      "condition": "unknown",
+      "price": 38148.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Nissan Kicks Sr Premiumin Abbotsford",
+      "vin": "3N8AP6DD9VL322358",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/inventory/bf9375d77553.html",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Kicks",
+      "condition": "unknown",
+      "price": 38398.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Nissan Kicks Sr Premiumin Abbotsford",
+      "vin": "3N8AP6DD9VL322358",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/inventory/bfbe7c86b7e3.html",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Kicks",
+      "condition": "unknown",
+      "price": 38398.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Nissan Kicks Rock Creekin Abbotsford",
+      "vin": "3N8AP6CB9VL324174",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/inventory/280f7c793343.html",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Kicks",
+      "condition": "unknown",
+      "price": 36098.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Nissan Kicks Rock Creekin Abbotsford",
+      "vin": "3N8AP6CB9VL324174",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/inventory/286da352b297.html",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Kicks",
+      "condition": "unknown",
+      "price": 36098.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Nissan Kicks SVin Abbotsford",
+      "vin": "3N8AP6CB9VL321565",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/inventory/8dfb4ab5c81f.html",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Kicks",
+      "condition": "unknown",
+      "price": 33998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Nissan Kicks SVin Abbotsford",
+      "vin": "3N8AP6CB9VL321565",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/inventory/e80bb96b9ad8.html",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Kicks",
+      "condition": "unknown",
+      "price": 33998.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2027 Nissan LEAF SVin Abbotsford",
       "vin": "JN1AZ2CA3VM401507",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/inventory/915e217a08bc.html",
@@ -1576,20 +1686,31 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2027 Nissan LEAF SVin Abbotsford",
-      "vin": "JN1AZ2CAXVM402444",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/inventory/ec1fb22eb6bc.html",
+      "name": "New 2027 Nissan LEAF SV+ FWDin Abbotsford",
+      "vin": "JN1AZ2CA3VM401507",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/inventory/9de4b6c2c9cf.html",
       "year": 2027,
       "make": "Nissan",
       "model": "Leaf",
       "condition": "unknown",
-      "price": 50748.0,
+      "price": 45293.0,
       "price_currency": "CAD"
     },
     {
       "name": "New 2027 Nissan Sentra Sv Premiumin Abbotsford",
       "vin": "3N1AB9CV6VY228059",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/inventory/39b026b152ee.html",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Sentra",
+      "condition": "unknown",
+      "price": 31218.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Nissan Sentra SV Sedanin Abbotsford",
+      "vin": "3N1AB9CV6VY228059",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-nissan-mirror/inventory/b1f2c16e4f4b.html",
       "year": 2027,
       "make": "Nissan",
       "model": "Sentra",
